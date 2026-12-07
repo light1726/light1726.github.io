@@ -150,6 +150,15 @@ Before joining CUHK, I received my M.E. from Tsinghua University, advised by [Pr
   <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/huilu1726/"><i class="fa-brands fa-linkedin" aria-hidden="true"></i>LinkedIn</a>
 </div>
 
+<section class="home-section">
+<h2>News</h2>
+
+<ul class="service-list">
+  <li>One paper accepted to <b>AAAI 2027</b>.</li>
+  <li>Four papers accepted to <b>NCMMSC 2026</b>; one — <a href="https://arxiv.org/abs/2604.19635">"StarTSE"</a> — was recommended to the <b>Spotlight forum</b>.</li>
+</ul>
+</section>
+
 <!-- <div class="research-highlight">
   <strong>Current focus:</strong> full-duplex spoken dialogue systems that route streaming user speech into LLMs during generation.
   See the latest <a href="/duplex-demo/">interactive demo</a>.
@@ -159,12 +168,12 @@ Before joining CUHK, I received my M.E. from Tsinghua University, advised by [Pr
 <h2>Education</h2>
 
 <div class="entry">
-  <div><span class="entry-title">Ph.D. in Information Systems</span>, The Chinese University of Hong Kong</div>
+  <div><span class="entry-title">Ph.D. in Systems Engineering and Engineering Management</span>, The Chinese University of Hong Kong</div>
   <div class="entry-meta">2020.08 – 2026.06 · Advisor: <a href="https://www.se.cuhk.edu.hk/people/academic-staff/prof-meng-mei-ling-helen/">Prof. Helen Meng</a></div>
 </div>
 
 <div class="entry">
-  <div><span class="entry-title">M.E. in Computer Science</span>, Tsinghua University</div>
+  <div><span class="entry-title">M.E. in Computer Technology</span>, Tsinghua University</div>
   <div class="entry-meta">2017.09 – 2020.07 · Advisor: <a href="https://thuhcsi.github.io/zywu.html">Prof. Zhiyong Wu</a></div>
 </div>
 
@@ -218,7 +227,35 @@ Before joining CUHK, I received my M.E. from Tsinghua University, advised by [Pr
 </section>
 
 <section class="home-section">
-<h2>Challenge Award</h2>
+<h2>Awards</h2>
+
+<div class="award-card">
+  <div>
+    <div class="entry-title">Hong Kong ICT Awards 2026 — Three Smart People Awards</div>
+    <div class="entry-meta">Vocal Engineering Technologies · "TalkClear"</div>
+    <div class="entry-desc">
+      Our team at Vocal Engineering Technologies won the Smart People Grand Award, the Smart People (Smart Ageing) Gold Award, and the Smart People Best Use of AI Award for TalkClear, a speech-reconstruction app.
+    </div>
+    <div class="award-links">
+      [<a href="https://www.hkictawards.hk/past-winner/2026-smart-people-award-grand-award/">awards</a>]
+      [<a href="https://www.vocal-engineering.com/about.html">company</a>]
+    </div>
+  </div>
+</div>
+
+<div class="award-card">
+  <div>
+    <div class="entry-title">Spotlight Paper</div>
+    <div class="entry-meta">NCMMSC 2026 — the 21st National Conference on Man-Machine Speech Communication</div>
+    <div class="entry-desc">
+      "StarTSE: Towards Streaming Target Speaker Extraction via Chunk-wise Interleaved Splicing of Autoregressive Language Model" was selected for the Spotlight forum.
+    </div>
+    <div class="award-links">
+      [<a href="https://arxiv.org/abs/2604.19635">paper</a>]
+    </div>
+  </div>
+  <img src="/assets/img/ncmmsc2026-spotlight.png" alt="Certificate excerpt: StarTSE selected for the NCMMSC 2026 Spotlight forum">
+</div>
 
 <div class="award-card">
   <div>
@@ -243,6 +280,12 @@ Before joining CUHK, I received my M.E. from Tsinghua University, advised by [Pr
 
 <h3 class="topic-title"><i class="fa-solid fa-comments" aria-hidden="true"></i>Speech-based Language Modeling & Full-Duplex Spoken Dialogue</h3>
 <ol class="paper-list">
+  <li>
+    <span class="paper-title">LibriSpeech-Real-QA: A Benchmark for Streaming Question Answering.</span>
+    <span class="paper-authors">Zewen Zhan, <b>Hui Lu</b>, Xueyuan Chen, Huimeng Wang, Yikai Huang, Xixin Wu, Shiyin Kang, Bin Xia, Zhiyong Wu.</span>
+    <span class="paper-venue">arXiv preprint, 2026.</span>
+    <span class="paper-links">[<a href="https://arxiv.org/abs/2611.06496">paper</a>] [<a href="https://zxzxz-1.github.io/librispeech-real-qa-demo/">demo</a>] [<a href="https://huggingface.co/datasets/light1726/librispeech-realtime-qa">dataset</a>]</span>
+  </li>
   <li>
     <span class="paper-title">How Should LLMs Listen While Speaking? A Study of User-Stream Routing in Full-Duplex Spoken Dialogue.</span>
     <span class="paper-authors"><b>Hui Lu</b>, Xueyuan Chen, Huimeng Wang, Shuhai Peng, Shiyin Kang, Xixin Wu, Zhiyong Wu.</span>
