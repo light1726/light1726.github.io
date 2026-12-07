@@ -61,12 +61,18 @@ latest_posts:
   }
   .award-card {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(180px, 260px);
+    grid-template-columns: minmax(0, 1fr) 150px;
     gap: 1rem;
-    align-items: start;
+    align-items: center;
+    margin-bottom: 1.6rem;
+  }
+  .award-card:last-child {
+    margin-bottom: 0;
   }
   .award-card img {
-    width: 100%;
+    width: 150px;
+    height: 100px;
+    object-fit: cover;
     border: 1px solid var(--global-divider-color);
     border-radius: 0.35rem;
   }
@@ -130,6 +136,11 @@ latest_posts:
   .service-list li {
     margin-bottom: 0.45rem;
   }
+  .title-note {
+    font-weight: 400;
+    font-size: 0.8rem;
+    margin-left: 0.35rem;
+  }
   @media (max-width: 768px) {
     .award-card {
       grid-template-columns: 1fr;
@@ -140,7 +151,7 @@ latest_posts:
 Hi! I am Hui Lu (卢辉), a researcher and engineer working on speech and language technologies. My current research focuses on **speech-based language modeling** and **full-duplex spoken dialogue**. My goal is to build seamless voice interaction interfaces for AI agents, making human-agent communication more natural and efficient.
 I also work on disentangled speech representation learning, text-to-speech synthesis, and voice conversion.
 
-I recently defended my Ph.D. thesis at the Chinese University of Hong Kong (CUHK), where I am advised by [Prof. Helen Meng](https://www.se.cuhk.edu.hk/people/academic-staff/prof-meng-mei-ling-helen/).
+I obtained my Ph.D. from the Chinese University of Hong Kong (CUHK), where I was advised by [Prof. Helen Meng](https://www.se.cuhk.edu.hk/people/academic-staff/prof-meng-mei-ling-helen/).
 Before joining CUHK, I received my M.E. from Tsinghua University, advised by [Prof. Zhiyong Wu](https://thuhcsi.github.io/zywu.html), and my B.E. from Tongji University.
 
 <div class="profile-links">
@@ -154,7 +165,7 @@ Before joining CUHK, I received my M.E. from Tsinghua University, advised by [Pr
 <h2>News</h2>
 
 <ul class="service-list">
-  <li>One paper accepted to <b>AAAI 2027</b>.</li>
+  <li>"FixVoice: Generative Dysarthric Speech Reconstruction via Hierarchical Token Prediction" accepted to <b>AAAI 2027</b>.</li>
   <li>Four papers accepted to <b>NCMMSC 2026</b>; one — <a href="https://arxiv.org/abs/2604.19635">"StarTSE"</a> — was recommended to the <b>Spotlight forum</b>.</li>
 </ul>
 </section>
@@ -232,20 +243,22 @@ Before joining CUHK, I received my M.E. from Tsinghua University, advised by [Pr
 <div class="award-card">
   <div>
     <div class="entry-title">Hong Kong ICT Awards 2026 — Three Smart People Awards</div>
-    <div class="entry-meta">Vocal Engineering Technologies · "TalkClear"</div>
+    <div class="entry-meta"><a target="_blank" href="https://www.vocal-engineering.com/about.html">Vocal Engineering Technologies</a> · "TalkClear"</div>
     <div class="entry-desc">
-      Our team at Vocal Engineering Technologies won the Smart People Grand Award, the Smart People (Smart Ageing) Gold Award, and the Smart People Best Use of AI Award for TalkClear, a speech-reconstruction app.
+      Our team at Vocal Engineering Technologies won the <b>Smart People Grand Award</b>, the <b>Smart People (Smart Ageing) Gold Award</b>, and the <b>Smart People Best Use of AI Award</b> for TalkClear, a speech-reconstruction app.
     </div>
     <div class="award-links">
-      [<a href="https://www.hkictawards.hk/past-winner/2026-smart-people-award-grand-award/">awards</a>]
-      [<a href="https://www.vocal-engineering.com/about.html">company</a>]
+      [<a href="https://www.hkictawards.hk/past-winner/2026-smart-people-award-grand-award/">official announcement</a>]
     </div>
   </div>
+  <a target="_blank" href="/assets/img/hkict2026-smart-people.png">
+    <img src="/assets/img/hkict2026-smart-people.png" alt="Vocal Engineering Technologies receiving three Smart People awards at the Hong Kong ICT Awards 2026">
+  </a>
 </div>
 
 <div class="award-card">
   <div>
-    <div class="entry-title">Spotlight Paper</div>
+    <div class="entry-title">NCMMSC 2026 Spotlight Paper</div>
     <div class="entry-meta">NCMMSC 2026 — the 21st National Conference on Man-Machine Speech Communication</div>
     <div class="entry-desc">
       "StarTSE: Towards Streaming Target Speaker Extraction via Chunk-wise Interleaved Splicing of Autoregressive Language Model" was selected for the Spotlight forum.
@@ -254,12 +267,14 @@ Before joining CUHK, I received my M.E. from Tsinghua University, advised by [Pr
       [<a href="https://arxiv.org/abs/2604.19635">paper</a>]
     </div>
   </div>
-  <img src="/assets/img/ncmmsc2026-spotlight.png" alt="Certificate excerpt: StarTSE selected for the NCMMSC 2026 Spotlight forum">
+  <a target="_blank" href="/assets/img/ncmmsc2026-spotlight.png">
+    <img src="/assets/img/ncmmsc2026-spotlight.png" alt="Certificate excerpt: StarTSE selected for the NCMMSC 2026 Spotlight forum">
+  </a>
 </div>
 
 <div class="award-card">
   <div>
-    <div class="entry-title">3rd Place, Track 2: Full-Duplex Interaction</div>
+    <div class="entry-title">ICASSP 2026 Challenge — 3rd Place, Track 2: Full-Duplex Interaction</div>
     <div class="entry-meta">ICASSP 2026 Human-like Spoken Dialogue Systems Challenge</div>
     <div class="entry-desc">
       I led the team "SenseDialog" and developed a cascaded spoken dialogue system that ranked 3rd in the full-duplex interaction track.
@@ -276,13 +291,13 @@ Before joining CUHK, I received my M.E. from Tsinghua University, advised by [Pr
 </section>
 
 <section class="home-section">
-<h2>Selected Publications</h2>
+<h2>Selected Publications<span class="entry-meta title-note">(* co-first author)</span></h2>
 
 <h3 class="topic-title"><i class="fa-solid fa-comments" aria-hidden="true"></i>Speech-based Language Modeling & Full-Duplex Spoken Dialogue</h3>
 <ol class="paper-list">
   <li>
     <span class="paper-title">LibriSpeech-Real-QA: A Benchmark for Streaming Question Answering.</span>
-    <span class="paper-authors">Zewen Zhan, <b>Hui Lu</b>, Xueyuan Chen, Huimeng Wang, Yikai Huang, Xixin Wu, Shiyin Kang, Bin Xia, Zhiyong Wu.</span>
+    <span class="paper-authors">Zewen Zhan<b>*</b>, <b>Hui Lu*</b>, Xueyuan Chen, Huimeng Wang, Yikai Huang, Xixin Wu, Shiyin Kang, Bin Xia, Zhiyong Wu.</span>
     <span class="paper-venue">arXiv preprint, 2026.</span>
     <span class="paper-links">[<a href="https://arxiv.org/abs/2611.06496">paper</a>] [<a href="https://zxzxz-1.github.io/librispeech-real-qa-demo/">demo</a>] [<a href="https://huggingface.co/datasets/light1726/librispeech-realtime-qa">dataset</a>]</span>
   </li>
